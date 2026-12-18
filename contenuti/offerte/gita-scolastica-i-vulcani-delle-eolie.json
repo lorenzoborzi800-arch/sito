@@ -1,0 +1,16 @@
+{
+  "titolo": "Gita scolastica: i vulcani delle Eolie",
+  "destinazione": "Vulcano e Lipari",
+  "prezzo": "[DA COMPILARE: prezzo per studente]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "Viaggio d'istruzione tra scienze della Terra e storia: cratere di Vulcano e Museo archeologico di Lipari.",
+  "galleria": [],
+  "categorie": [
+    "gite",
+    "eolie"
+  ],
+  "inEvidenza": true,
+  "ordine": 3,
+  "esempio": true
+}

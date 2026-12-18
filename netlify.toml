@@ -1,0 +1,4 @@
+# A ogni salvataggio dal pannello Netlify ricrea js/offerte.js e ripubblica il sito
+[build]
+  command = "node strumenti/genera-offerte.js"
+  publish = "."

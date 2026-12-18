@@ -1,0 +1,15 @@
+{
+  "titolo": "Weekend in una città d'arte",
+  "destinazione": "[DA COMPILARE: città]",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "[DA COMPILARE: descrizione dell'offerta]",
+  "galleria": [],
+  "categorie": [
+    "citta"
+  ],
+  "inEvidenza": false,
+  "ordine": 7,
+  "esempio": true
+}

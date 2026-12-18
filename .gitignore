@@ -1,0 +1,9 @@
+node_modules/
+sorgenti/**/scaricati/
+.impeccable/
+.claude/
+
+# Originali e video con persone: restano solo sul computer (il repository e pubblico)
+foto/
+video/
+media/serata-gita*

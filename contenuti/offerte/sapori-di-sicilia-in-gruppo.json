@@ -1,0 +1,15 @@
+{
+  "titolo": "Sapori di Sicilia in gruppo",
+  "destinazione": "[DA COMPILARE: destinazione]",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "Tour enogastronomico per associazioni e gruppi di amici, tra borghi, cantine e ristoranti di pesce.",
+  "galleria": [],
+  "categorie": [
+    "gruppi"
+  ],
+  "inEvidenza": true,
+  "ordine": 5,
+  "esempio": true
+}

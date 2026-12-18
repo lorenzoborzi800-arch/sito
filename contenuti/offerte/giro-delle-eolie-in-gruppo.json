@@ -1,0 +1,16 @@
+{
+  "titolo": "Giro delle Eolie in gruppo",
+  "destinazione": "Lipari, Vulcano, Salina",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "Pullman da Misterbianco, aliscafo e giornata in barca tra le isole, con pranzo a base di pesce.",
+  "galleria": [],
+  "categorie": [
+    "eolie",
+    "gruppi"
+  ],
+  "inEvidenza": true,
+  "ordine": 2,
+  "esempio": true
+}

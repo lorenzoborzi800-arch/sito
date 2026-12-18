@@ -1,0 +1,22 @@
+{
+  "titolo": "Isole Eolie, il relax ti aspetta",
+  "destinazione": "Isole Eolie",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "4 giorni e 3 notti",
+  "descrizione": "Quattro giorni tra mare cristallino, calette e tramonti sulle isole. [DA COMPILARE: cosa è incluso, es. aliscafo, hotel, escursione in barca]",
+  "galleria": [
+    {
+      "foto": "/img/offerta-eolie-relax-640.webp",
+      "alt": "Locandina 360 gradi «Il relax ti aspetta»: Isole Eolie, 4 giorni e 3 notti, su un mare turchese con due persone che nuotano"
+    }
+  ],
+  "categorie": [
+    "eolie",
+    "mare"
+  ],
+  "inEvidenza": true,
+  "ordine": 1,
+  "esempio": false,
+  "parteFoto": "alto"
+}

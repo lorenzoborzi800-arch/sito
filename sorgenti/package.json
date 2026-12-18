@@ -1,0 +1,21 @@
+{
+  "name": "sito-360gradi-scene-3d",
+  "private": true,
+  "type": "module",
+  "description": "Scene 3D della home del sito 360 gradi: l'intro (Terra, Sicilia, mappa di Misterbianco) e 'Scopri le Eolie'. Istruzioni in intro-3d/LEGGIMI.md ed eolie-3d/LEGGIMI.md",
+  "scripts": {
+    "precompila": "node -e \"const fs=require('fs');for(const f of fs.readdirSync('../js'))if(/^three-.*\\.js$/.test(f))fs.unlinkSync('../js/'+f)\"",
+    "compila": "esbuild eolie-3d-scena=eolie-3d/scena.js intro-3d-scena=intro-3d/scena.js --bundle --format=esm --splitting --minify --target=es2020 --log-level=warning --outdir=../js --entry-names=[name] --chunk-names=three-[hash]",
+    "eolie:terreno": "node eolie-3d/terreno.mjs ../dati",
+    "intro:rilievo": "node intro-3d/rilievo.mjs intro-3d/scaricati",
+    "intro:texture": "node intro-3d/texture.mjs intro-3d/scaricati ../dati/intro",
+    "intro:mappa": "node intro-3d/mappa.mjs intro-3d/scaricati ../dati/intro"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "geotiff": "3.0.5",
+    "pngjs": "7.0.0",
+    "sharp": "0.34.5",
+    "three": "0.187.0"
+  }
+}

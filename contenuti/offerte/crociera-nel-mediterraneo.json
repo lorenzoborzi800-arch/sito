@@ -1,0 +1,15 @@
+{
+  "titolo": "Crociera nel Mediterraneo",
+  "destinazione": "[DA COMPILARE: itinerario]",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "[DA COMPILARE: compagnia, nave e porti toccati]",
+  "galleria": [],
+  "categorie": [
+    "crociere"
+  ],
+  "inEvidenza": true,
+  "ordine": 6,
+  "esempio": true
+}

@@ -1,0 +1,16 @@
+{
+  "titolo": "Luna di miele su misura",
+  "destinazione": "[DA COMPILARE: destinazione]",
+  "prezzo": "[DA COMPILARE: prezzo]",
+  "periodo": "[DA COMPILARE: periodo]",
+  "durata": "[DA COMPILARE: durata]",
+  "descrizione": "Voli, hotel romantico ed esperienze scelte insieme a voi, con la nostra assistenza durante tutto il viaggio.",
+  "galleria": [],
+  "categorie": [
+    "nozze",
+    "mare"
+  ],
+  "inEvidenza": true,
+  "ordine": 4,
+  "esempio": true
+}

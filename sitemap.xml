@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sostituisci https://DOMINIO-DA-COMPILARE.it con l'indirizzo vero del sito -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/offerte.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/isole-eolie.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/gite-scolastiche.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/viaggi-di-gruppo.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/viaggi-di-nozze.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/crociere.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/chi-siamo.html</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/preventivo.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/contatti.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/privacy.html</loc><lastmod>2026-12-14</lastmod><priority>0.2</priority></url>
+  <url><loc>https://DOMINIO-DA-COMPILARE.it/cookie.html</loc><lastmod>2026-12-14</lastmod><priority>0.2</priority></url>
+</urlset>

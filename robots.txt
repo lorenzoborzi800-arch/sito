@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /grazie.html
+Disallow: /admin/
+
+# Sostituisci DOMINIO-DA-COMPILARE.it con l'indirizzo vero del sito
+Sitemap: https://DOMINIO-DA-COMPILARE.it/sitemap.xml

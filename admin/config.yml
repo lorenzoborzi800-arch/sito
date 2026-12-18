@@ -1,0 +1,80 @@
+# =====================================================================
+# Pannello di gestione delle offerte (Decap CMS) – 360 gradi
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# ACCESSO
+# Per far entrare il cliente con email e password si usa DecapBridge.
+# Dopo aver creato il sito su https://decapbridge.com, sostituisci TUTTO
+# il blocco "backend" qui sotto con quello che ti genera DecapBridge.
+# Vedi GUIDA-PANNELLO.md.
+# ---------------------------------------------------------------------
+backend:
+  name: github
+  repo: UTENTE-GITHUB/sito
+  branch: main
+
+# Solo per le prove sul computer (vedi GUIDA-PANNELLO.md): online non ha effetto
+local_backend: true
+
+locale: it
+publish_mode: simple
+
+# Dove finiscono le foto caricate dal pannello
+media_folder: img/offerte
+public_folder: /img/offerte
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: offerte
+    label: Offerte
+    label_singular: Offerta
+    folder: contenuti/offerte
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: titolo
+    slug: "{{slug}}"
+    summary: "{{titolo}} – {{destinazione}}"
+    sortable_fields: [titolo, destinazione, data_partenza, ordine]
+    fields:
+      - { name: titolo, label: Titolo, widget: string }
+      - { name: destinazione, label: Destinazione, widget: string }
+      - { name: prezzo, label: Prezzo, widget: string, hint: "Basta il numero, per esempio 390. Sul sito compare «a partire da 390 €»." }
+      - { name: data_partenza, label: Data di partenza, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { name: data_ritorno, label: Data di ritorno, widget: datetime, required: false, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { name: periodo, label: Periodo scritto a parole, widget: string, required: false, hint: "Solo se non ci sono date precise, per esempio «Giugno – settembre 2027». Se lo compili, sul sito compare questo al posto delle date." }
+      - { name: durata, label: Durata, widget: string, required: false, hint: "Per esempio «4 giorni e 3 notti». Se lo lasci vuoto viene calcolata dalle date." }
+      - { name: descrizione, label: Descrizione, widget: text }
+      - name: galleria
+        label: Galleria di foto
+        label_singular: foto
+        widget: list
+        required: false
+        hint: "La prima foto è quella della scheda. Trascina per cambiare l'ordine."
+        fields:
+          - { name: foto, label: Foto, widget: image, media_library: { config: { max_file_size: 6000000 } } }   # max 6 MB
+          - { name: alt, label: Cosa si vede nella foto, widget: string, required: false }
+      - name: categorie
+        label: Categorie
+        widget: select
+        multiple: true
+        min: 1
+        max: 7
+        hint: "Decidono in quali pagine del sito compare l'offerta."
+        options:
+          - { label: Mare, value: mare }
+          - { label: Isole Eolie, value: eolie }
+          - { label: Crociere, value: crociere }
+          - { label: Città, value: citta }
+          - { label: Viaggi di nozze, value: nozze }
+          - { label: Viaggi di gruppo, value: gruppi }
+          - { label: Gite scolastiche, value: gite }
+      - { name: inEvidenza, label: Mostra anche in home (massimo 6), widget: boolean, required: false, default: false }
+      - { name: ordine, label: Posizione nell'elenco, widget: number, value_type: int, required: false, hint: "1 = prima. Vuoto = in fondo." }
+      - { name: parteFoto, label: Se la prima foto viene tagliata mostra la parte, widget: select, required: false, options: [{ label: In alto, value: alto }, { label: Al centro, value: centro }, { label: In basso, value: basso }] }
+      - { name: esempio, label: Offerta di esempio (mostra l'etichetta), widget: boolean, required: false, default: false }
